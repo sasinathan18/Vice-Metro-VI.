@@ -1,0 +1,14 @@
+BUILD THE APK (cloud build)
+
+This project is prepared for a GitHub Actions build. This environment does not have the Android SDK/Gradle installed, so it cannot compile the APK locally.
+
+1. Create a new GitHub repository and upload all files/folders in this project (including the hidden .github folder).
+2. Open the repository's Actions tab.
+3. Select "Build VICE METRO VI APK" and press "Run workflow" (or push to main).
+4. Wait for the workflow to finish successfully.
+5. Open the completed workflow run and download the artifact named "Vice-Metro-VI-debug-apk".
+6. Extract the artifact. It contains app-debug.apk.
+
+IMPORTANT:
+- This debug APK is for testing. For an Uptodown release, create a signed release APK in Android Studio (Build > Generate Signed Bundle / APK > APK), protect the signing key, and test the signed APK on a real Android phone.
+- Do not share your keystore or passwords.
